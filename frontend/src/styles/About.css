@@ -1,0 +1,214 @@
+@import './theme.css';
+
+.about-page {
+  background-color: var(--primary-white);
+}
+
+/* VMG Section */
+.vmg-section {
+  padding: 80px 0;
+  background: linear-gradient(135deg, var(--light-blue) 0%, var(--primary-white) 100%);
+}
+
+.vmg-section .page-title {
+  text-align: center;
+  color: var(--primary-orange);
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 60px;
+  letter-spacing: -1px;
+}
+
+.vmg-container {
+  gap: 30px;
+}
+
+.vmg-card {
+  margin-bottom: 20px;
+}
+
+.vmg-item {
+  background: var(--primary-white);
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(255, 127, 0, 0.1);
+  border-left: 4px solid var(--primary-orange);
+  height: 100%;
+}
+
+.vmg-item h3 {
+  color: var(--primary-orange);
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.vmg-item p {
+  color: var(--medium-gray);
+  line-height: 1.8;
+  font-size: 0.95rem;
+}
+
+/* About Us Section */
+.about-us-section {
+  padding: 80px 0;
+  background-color: var(--off-white);
+}
+
+.about-us-section h2 {
+  color: var(--primary-orange);
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+.about-content p {
+  color: var(--medium-gray);
+  line-height: 1.9;
+  font-size: 1rem;
+  margin-bottom: 15px;
+}
+
+.about-features {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+}
+
+.about-features li {
+  color: var(--dark-gray);
+  padding: 8px 0;
+  padding-left: 30px;
+  position: relative;
+  font-weight: 500;
+}
+
+.about-features li:before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: var(--primary-orange);
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.about-trust {
+  padding-left: 20px;
+}
+
+.trust-highlights {
+  display: flex;
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.highlight-item {
+  flex: 1;
+  text-align: center;
+  padding: 20px;
+  background: linear-gradient(135deg, rgba(255, 127, 0, 0.1), rgba(74, 144, 226, 0.1));
+  border-radius: 8px;
+}
+
+.highlight-number {
+  display: block;
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--primary-orange);
+  margin-bottom: 5px;
+}
+
+.highlight-text {
+  display: block;
+  color: var(--medium-gray);
+  font-weight: 500;
+}
+
+/* Disclosure Section */
+.disclosure-section {
+  padding: 80px 0;
+  background-color: var(--primary-white);
+}
+
+.disclosure-title {
+  text-align: center;
+  color: var(--primary-orange);
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 50px;
+}
+
+.disclosure-content {
+  gap: 30px;
+}
+
+.disclosure-content h4 {
+  color: var(--dark-blue);
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.disclosure-box {
+  background: var(--light-white);
+  padding: 25px;
+  border-radius: 10px;
+  border-left: 4px solid var(--light-blue);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.disclosure-box ul {
+  list-style: none;
+  padding: 0;
+}
+
+.disclosure-box li {
+  color: var(--medium-gray);
+  padding: 10px 0;
+  line-height: 1.6;
+  border-bottom: 1px solid var(--border-gray);
+}
+
+.disclosure-box li:last-child {
+  border-bottom: none;
+}
+
+.disclosure-box strong {
+  color: var(--dark-gray);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .vmg-section .page-title {
+    font-size: 2rem;
+  }
+
+  .vmg-section {
+    padding: 50px 0;
+  }
+
+  .about-us-section {
+    padding: 50px 0;
+  }
+
+  .about-us-section h2 {
+    font-size: 1.8rem;
+  }
+
+  .trust-highlights {
+    flex-direction: column;
+  }
+
+  .about-trust {
+    padding-left: 0;
+    margin-top: 40px;
+  }
+
+  .disclosure-section {
+    padding: 50px 0;
+  }
+
+  .disclosure-title {
+    font-size: 2rem;
+  }
+}

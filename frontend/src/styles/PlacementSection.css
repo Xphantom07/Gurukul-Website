@@ -1,0 +1,123 @@
+.placement-section {
+  background: linear-gradient(135deg, #f8f9fa 0%, #e3f2fd 100%);
+  padding: 5rem 0 !important;
+}
+
+.placement-stat {
+  background: white;
+  border-radius: 15px;
+  padding: 2.5rem;
+  text-align: center;
+  box-shadow: var(--box-shadow);
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.placement-stat::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
+}
+
+.placement-stat:hover {
+  transform: translateY(-15px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.placement-icon {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1.5rem;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.placement-icon:hover {
+  transform: scale(1.05);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+.placement-number {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #FF7F00;
+  margin-bottom: 0.5rem;
+}
+
+.placement-label {
+  font-size: 1rem;
+  color: #666;
+  font-weight: 600;
+}
+
+
+
+.companies-section {
+  margin-top: 4rem;
+  padding: 2rem;
+  background: white;
+  border-radius: 15px;
+  box-shadow: var(--box-shadow);
+}
+
+.companies-title {
+  text-align: center;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--dark-color);
+  margin-bottom: 2rem;
+}
+
+.companies-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 1rem;
+}
+
+.company-badge {
+  background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+  color: white;
+  padding: 1rem;
+  border-radius: 10px;
+  text-align: center;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(26, 86, 219, 0.2);
+  border: 2px solid transparent;
+}
+
+.company-badge:hover {
+  box-shadow: 0 8px 25px rgba(26, 86, 219, 0.4);
+  transform: translateY(-5px);
+}
+
+@media (max-width: 768px) {
+  .placement-icon {
+    width: 70px;
+    height: 70px;
+  }
+
+  .placement-number {
+    font-size: 2rem;
+  }
+
+  .companies-grid {
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 0.8rem;
+  }
+
+  .company-badge {
+    padding: 0.8rem;
+    font-size: 0.85rem;
+  }
+}

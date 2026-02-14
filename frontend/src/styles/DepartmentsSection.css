@@ -1,0 +1,128 @@
+@import './theme.css';
+
+.departments-section {
+  background: linear-gradient(135deg, var(--light-blue) 0%, var(--off-white) 100%);
+  padding: 80px 0;
+}
+
+.dept-card {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(255, 127, 0, 0.1);
+  transition: all 0.3s ease;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  border-left: 4px solid #FF7F00;
+  position: relative;
+}
+
+.dept-card:hover {
+  box-shadow: 0 8px 25px rgba(255, 127, 0, 0.15);
+}
+
+.dept-header {
+  padding: 2rem 1.5rem;
+  background: linear-gradient(135deg, rgba(255, 127, 0, 0.05), transparent);
+  text-align: center;
+}
+
+.dept-icon {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  margin: 0 auto 1rem;
+  box-shadow: 0 6px 15px rgba(255, 127, 0, 0.2);
+}
+
+.dept-name {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--dark-gray);
+  margin: 1rem 0 0.5rem;
+}
+
+.dept-code {
+  display: inline-block;
+  background: var(--light-white);
+  padding: 0.4rem 1rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #FF7F00;
+}
+
+.dept-body {
+  padding: 1.5rem;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.dept-description {
+  color: var(--medium-gray);
+  margin-bottom: 1.5rem;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.dept-stats {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 1.5rem;
+  padding: 1rem 0;
+  border-top: 1px solid var(--border-gray);
+  border-bottom: 1px solid var(--border-gray);
+}
+
+.stat {
+  text-align: center;
+  flex: 1;
+}
+
+.stat-number {
+  display: block;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #FF7F00;
+}
+
+.stat-label {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--light-gray);
+  margin-top: 0.3rem;
+}
+
+.dept-btn {
+  margin-top: auto;
+  background: linear-gradient(135deg, #FF7F00, #E67E00);
+  border: none;
+  color: white;
+  padding: 0.8rem 1.5rem;
+  border-radius: 25px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 0.95rem;
+}
+
+.dept-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(255, 127, 0, 0.3);
+}
+
+@media (max-width: 768px) {
+  .dept-card {
+    margin-bottom: 1rem;
+  }
+
+  .dept-name {
+    font-size: 1.2rem;
+  }
+}

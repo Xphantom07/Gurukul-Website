@@ -1,0 +1,216 @@
+@import './theme.css';
+
+.contact-page {
+  background-color: var(--primary-white);
+}
+
+/* Contact Header */
+.contact-header {
+  padding: 80px 0;
+  background: linear-gradient(135deg, var(--primary-orange) 0%, var(--dark-orange) 100%);
+  color: var(--primary-white);
+  text-align: center;
+}
+
+.contact-header .page-title {
+  color: var(--primary-white);
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.contact-header .page-subtitle {
+  font-size: 1.2rem;
+  font-weight: 300;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* Contact Info Section */
+.contact-info-section {
+  padding: 80px 0;
+  background-color: var(--off-white);
+}
+
+.contact-info-card {
+  margin-bottom: 30px;
+}
+
+.info-box {
+  background: var(--primary-white);
+  padding: 30px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(255, 127, 0, 0.1);
+  border-top: 4px solid var(--primary-orange);
+  transition: var(--transition);
+}
+
+.info-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(255, 127, 0, 0.15);
+}
+
+.contact-icon {
+  font-size: 2.5rem;
+  color: var(--primary-orange);
+  margin-bottom: 15px;
+}
+
+.info-box h4 {
+  color: var(--dark-gray);
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.info-box p {
+  color: var(--medium-gray);
+  font-size: 0.95rem;
+  margin: 5px 0;
+  line-height: 1.6;
+}
+
+/* Contact Form Section */
+.contact-form-section {
+  padding: 80px 0;
+  background-color: var(--primary-white);
+}
+
+.contact-form-wrapper h2,
+.reach-us-wrapper h2 {
+  color: var(--primary-orange);
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+
+.contact-form {
+  background: var(--light-white);
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.contact-form .form-label {
+  color: var(--dark-gray);
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.contact-form .form-control,
+.contact-form .form-control:focus {
+  border: 2px solid var(--border-gray);
+  border-radius: 6px;
+  font-size: 0.95rem;
+  transition: var(--transition);
+}
+
+.contact-form .form-control:focus {
+  border-color: var(--primary-orange);
+  box-shadow: 0 0 0 0.2rem rgba(255, 127, 0, 0.15);
+}
+
+.btn-submit {
+  background: linear-gradient(135deg, var(--primary-orange), var(--dark-orange));
+  color: var(--primary-white);
+  border: none;
+  padding: 12px 40px;
+  font-weight: 600;
+  border-radius: 6px;
+  transition: var(--transition);
+  width: 100%;
+  font-size: 1rem;
+}
+
+.btn-submit:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(255, 127, 0, 0.3);
+}
+
+/* Reach Us Section */
+.reach-us-content {
+  background: var(--light-white);
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.reach-us-content p {
+  color: var(--medium-gray);
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
+
+.location-map {
+  margin: 25px 0;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.reach-us-content h4 {
+  color: var(--dark-gray);
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-top: 25px;
+  margin-bottom: 15px;
+}
+
+/* Social Links */
+.social-links {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.social-icon {
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, var(--primary-orange), var(--dark-orange));
+  color: var(--primary-white);
+  border-radius: 50%;
+  font-size: 1.2rem;
+  transition: var(--transition);
+}
+
+.social-icon:hover {
+  transform: translateY(-3px) rotate(5deg);
+  box-shadow: 0 6px 15px rgba(255, 127, 0, 0.3);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .contact-header .page-title {
+    font-size: 2rem;
+  }
+
+  .contact-header .page-subtitle {
+    font-size: 1rem;
+  }
+
+  .contact-header {
+    padding: 50px 0;
+  }
+
+  .contact-info-section {
+    padding: 50px 0;
+  }
+
+  .contact-form-section {
+    padding: 50px 0;
+  }
+
+  .contact-form-wrapper,
+  .reach-us-wrapper {
+    margin-bottom: 40px;
+  }
+
+  .social-icon {
+    width: 40px;
+    height: 40px;
+    font-size: 1rem;
+  }
+}

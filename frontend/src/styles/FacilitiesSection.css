@@ -1,0 +1,115 @@
+.facilities-section {
+  background: linear-gradient(135deg, #ffffff 0%, #f5f5f5 100%);
+  padding: 5rem 0 !important;
+}
+
+.facility-card {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: var(--box-shadow);
+  transition: all 0.3s ease;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.facility-image-wrapper {
+  position: relative;
+  overflow: hidden;
+  height: 220px;
+}
+
+.facility-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.facility-card:hover .facility-image {
+  transform: scale(1.1);
+}
+
+.facility-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: all 0.3s ease;
+  z-index: 5;
+}
+
+.facility-card:hover .facility-overlay {
+  opacity: 1;
+}
+
+.facility-icon {
+  font-size: 3rem;
+  animation: bounce 2s infinite;
+}
+
+.facility-content {
+  padding: 1.5rem;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.facility-name {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--dark-color);
+  margin-bottom: 0.5rem;
+}
+
+.facility-description {
+  color: #666;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  flex-grow: 1;
+  margin-bottom: 1rem;
+}
+
+.facility-bar {
+  height: 4px;
+  width: 40px;
+  border-radius: 2px;
+  transition: width 0.3s ease;
+}
+
+.facility-card:hover .facility-bar {
+  width: 100%;
+}
+
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@media (max-width: 768px) {
+  .facility-image-wrapper {
+    height: 180px;
+  }
+
+  .facility-content {
+    padding: 1rem;
+  }
+
+  .facility-name {
+    font-size: 1rem;
+  }
+
+  .facility-icon {
+    font-size: 2rem;
+  }
+}

@@ -1,0 +1,300 @@
+@import './theme.css';
+
+.department-page {
+  background-color: var(--primary-white);
+}
+
+/* Department Header */
+.dept-header {
+  padding: 80px 0;
+  background: linear-gradient(135deg, var(--primary-orange) 0%, var(--dark-orange) 100%);
+  color: var(--primary-white);
+  text-align: center;
+}
+
+.dept-header h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+  letter-spacing: -1px;
+}
+
+.dept-header p {
+  font-size: 1.3rem;
+  font-weight: 300;
+  opacity: 0.95;
+}
+
+/* Intro Section */
+.dept-intro {
+  padding: 60px 0;
+  background-color: var(--light-white);
+}
+
+.intro-box {
+  background: var(--primary-white);
+  padding: 40px;
+  border-radius: 10px;
+  border-left: 5px solid var(--light-blue);
+  box-shadow: 0 4px 15px rgba(74, 144, 226, 0.1);
+}
+
+.intro-box h2 {
+  color: var(--primary-orange);
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.intro-box p {
+  color: var(--medium-gray);
+  line-height: 1.8;
+  font-size: 1rem;
+}
+
+/* Tabs Section */
+.dept-tabs {
+  padding: 80px 0;
+  background-color: var(--primary-white);
+}
+
+.tab-navigation {
+  margin-bottom: 50px;
+}
+
+.dept-nav {
+  display: flex;
+  gap: 10px;
+  border-bottom: 2px solid var(--light-gray);
+  flex-wrap: wrap;
+}
+
+.dept-nav .nav-item {
+  margin-bottom: -2px;
+}
+
+.dept-nav .nav-link {
+  color: var(--medium-gray);
+  font-weight: 600;
+  padding: 15px 20px;
+  border-bottom: 3px solid transparent;
+  transition: var(--transition);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1rem;
+}
+
+.dept-nav .nav-link:hover,
+.dept-nav .nav-link.active {
+  color: var(--primary-orange);
+  border-bottom-color: var(--primary-orange);
+}
+
+.dept-nav svg {
+  font-size: 1.1rem;
+}
+
+/* Tab Content */
+.tab-content {
+  padding: 40px 0;
+}
+
+.staff-card,
+.course-card {
+  margin-bottom: 30px;
+}
+
+.staff-item,
+.course-item {
+  background: linear-gradient(135deg, var(--light-white), rgba(255, 127, 0, 0.05));
+  padding: 25px;
+  border-radius: 8px;
+  border-left: 4px solid var(--primary-orange);
+  transition: var(--transition);
+  min-height: 180px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.staff-item:hover,
+.course-item:hover {
+  box-shadow: 0 6px 20px rgba(255, 127, 0, 0.15);
+  transform: translateY(-3px);
+}
+
+.staff-item h4,
+.course-item h4 {
+  color: var(--primary-orange);
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.staff-item p,
+.course-item p {
+  color: var(--medium-gray);
+  line-height: 1.6;
+  font-size: 0.95rem;
+  margin: 5px 0;
+}
+
+.staff-item .position {
+  color: var(--dark-blue);
+  font-weight: 600;
+}
+
+.staff-item .qualification {
+  font-style: italic;
+  color: var(--light-blue);
+}
+
+/* NAAC Info */
+.naac-info {
+  background: linear-gradient(135deg, var(--light-white), rgba(74, 144, 226, 0.05));
+  padding: 40px;
+  border-radius: 10px;
+  border-left: 5px solid var(--dark-blue);
+}
+
+.naac-info h3 {
+  color: var(--primary-orange);
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+.naac-info p {
+  color: var(--medium-gray);
+  line-height: 1.8;
+  margin-bottom: 15px;
+}
+
+.naac-info strong {
+  color: var(--dark-gray);
+  font-weight: 700;
+}
+
+.naac-info ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+.naac-info li {
+  color: var(--medium-gray);
+  padding: 8px 0;
+  padding-left: 25px;
+  position: relative;
+  font-weight: 500;
+}
+
+.naac-info li:before {
+  content: "→";
+  position: absolute;
+  left: 0;
+  color: var(--primary-orange);
+  font-weight: bold;
+}
+
+/* Student Corner Lists */
+.student-list {
+  list-style: none;
+  padding: 0;
+}
+
+.student-list li {
+  color: var(--medium-gray);
+  padding: 12px 0;
+  padding-left: 30px;
+  position: relative;
+  line-height: 1.6;
+  border-bottom: 1px solid var(--border-gray);
+  transition: var(--transition);
+}
+
+.student-list li:last-child {
+  border-bottom: none;
+}
+
+.student-list li:hover {
+  color: var(--primary-orange);
+  padding-left: 35px;
+}
+
+.student-list li:before {
+  content: "★";
+  position: absolute;
+  left: 0;
+  color: var(--light-blue);
+  font-size: 1rem;
+}
+
+/* SSCCS Specific Styling */
+.ssccs-page .dept-header {
+  background: linear-gradient(135deg, #FF6B5B 0%, #FF4500 100%);
+}
+
+.ssccs-page .dept-nav .nav-link.active {
+  color: #FF6B5B;
+  border-bottom-color: #FF6B5B;
+}
+
+/* SSCCM Specific Styling */
+.ssccm-page .dept-header {
+  background: linear-gradient(135deg, #4ECDC4 0%, #45B7AA 100%);
+}
+
+.ssccm-page .dept-nav .nav-link.active {
+  color: #4ECDC4;
+  border-bottom-color: #4ECDC4;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .dept-header h1 {
+    font-size: 2rem;
+  }
+
+  .dept-header p {
+    font-size: 1rem;
+  }
+
+  .dept-header {
+    padding: 50px 0;
+  }
+
+  .dept-intro {
+    padding: 40px 0;
+  }
+
+  .intro-box {
+    padding: 25px;
+  }
+
+  .intro-box h2 {
+    font-size: 1.5rem;
+  }
+
+  .dept-tabs {
+    padding: 50px 0;
+  }
+
+  .dept-nav {
+    gap: 5px;
+  }
+
+  .dept-nav .nav-link {
+    padding: 12px 15px;
+    font-size: 0.9rem;
+  }
+
+  .tab-content {
+    padding: 20px 0;
+  }
+
+  .naac-info {
+    padding: 25px;
+  }
+}

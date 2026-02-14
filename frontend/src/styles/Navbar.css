@@ -1,0 +1,102 @@
+@import './theme.css';
+
+.navbar-custom {
+  background: rgba(255, 255, 255, 0.95) !important;
+  box-shadow: 0 2px 10px rgba(255, 127, 0, 0.08);
+  padding: 0.8rem 0;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(10px);
+  z-index: 1000;
+}
+
+.navbar-custom.scrolled {
+  box-shadow: 0 5px 20px rgba(255, 127, 0, 0.12);
+  padding: 0.5rem 0;
+}
+
+.brand-logo {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-weight: 700;
+  color: var(--primary-orange) !important;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.brand-logo:hover {
+  transform: translateY(-2px);
+  filter: drop-shadow(0 4px 8px rgba(255, 127, 0, 0.3));
+}
+
+.logo-img {
+  height: 50px;
+  width: auto;
+}
+
+.brand-text {
+  font-size: 1.3rem;
+  background: linear-gradient(135deg, var(--primary-orange), var(--light-blue));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.nav-links .nav-link {
+  color: var(--dark-gray) !important;
+  font-weight: 500;
+  margin-left: 2rem;
+  position: relative;
+  transition: var(--transition);
+  font-size: 1rem;
+}
+
+.nav-links .nav-link::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: -5px;
+  left: 0;
+  background: linear-gradient(90deg, var(--primary-orange), var(--light-blue));
+  transition: width 0.3s ease;
+}
+
+.nav-links .nav-link:hover {
+  color: var(--primary-orange) !important;
+}
+
+.nav-links .nav-link:hover::after {
+  width: 100%;
+}
+
+.btn-admission {
+  background: linear-gradient(135deg, var(--primary-orange), var(--dark-orange)) !important;
+  color: white !important;
+  padding: 0.6rem 1.5rem !important;
+  border-radius: 25px;
+  margin-left: 1rem !important;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(255, 127, 0, 0.3);
+}
+
+.btn-admission:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(255, 127, 0, 0.5);
+}
+
+.btn-admission::after {
+  display: none !important;
+}
+
+@media (max-width: 768px) {
+  .nav-links .nav-link {
+    margin-left: 0;
+    margin-top: 0.5rem;
+  }
+
+  .btn-admission {
+    margin-left: 0 !important;
+    margin-top: 1rem;
+  }
+}

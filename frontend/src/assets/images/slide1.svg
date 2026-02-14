@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600">
+  <defs>
+    <linearGradient id="slideGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- Background -->
+  <rect width="1200" height="600" fill="url(#slideGrad1)"/>
+  <!-- Decorative Elements -->
+  <circle cx="150" cy="100" r="80" fill="rgba(255,255,255,0.1)"/>
+  <circle cx="1050" cy="500" r="120" fill="rgba(255,255,255,0.1)"/>
+  <!-- Text -->
+  <text x="600" y="250" font-size="48" fill="white" text-anchor="middle" font-weight="bold">Swaminarayan Gurukul</text>
+  <text x="600" y="320" font-size="32" fill="rgba(255,255,255,0.9)" text-anchor="middle">Excellence in Education</text>
+  <text x="600" y="380" font-size="24" fill="rgba(255,255,255,0.8)" text-anchor="middle">Building Tomorrow's Leaders Today</text>
+  <!-- Om Symbol -->
+  <text x="100" y="550" font-size="60" fill="rgba(255,255,255,0.3)">ॐ</text>
+</svg>
